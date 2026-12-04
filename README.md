@@ -12,7 +12,7 @@ Chowdhury, K. (2023). *Towards a Deep Learning Approach to Regularize Discourse 
 
 1. Chowdhury, K. Computational stratification and engineering framework of the PDCD1/CD2 immune axis in triple-negative breast cancer. Clin. Cancer Bull. 5, 11 (2026). https://doi.org/10.1007/s44272-026-00063-5
 
-2. Koushik Chowdhury. **Bridging Sensor Domains: Cross-Modal Transfer and Blink Detection Generalization Between EOG and Eye-Tracking Signals.** . [Upon request]
+2. Koushik Chowdhury. **Bridging Sensor Domains: Cross-Modal Transfer and Blink Detection Generalization Between EOG and Eye-Tracking Signals.** . https://doi.org/10.1109/JSEN.2026.3751251
 
 3. Koushik Chowdhury. **Multimodal Adversarial Sensitivity Maps as Biological Probes for Triple Negative Breast Cancer Characterization** . In *Under review*,  [Upon request]
 
