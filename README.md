@@ -14,7 +14,7 @@ Chowdhury, K. (2023). *Towards a Deep Learning Approach to Regularize Discourse 
 
 2. Koushik Chowdhury. **Bridging Sensor Domains: Cross-Modal Transfer and Blink Detection Generalization Between EOG and Eye-Tracking Signals.** . https://doi.org/10.1109/JSEN.2026.3751251
 
-3. Koushik Chowdhury. **Multimodal Adversarial Sensitivity Maps as Biological Probes for Triple Negative Breast Cancer Characterization** . In *Press*,  [Upon request]
+3. Koushik Chowdhury. **Multimodal Adversarial Sensitivity Maps as Biological Probes for Triple Negative Breast Cancer Characterization.** https://doi.org/10.1186/s42492-026-00244-y
 
 ---
 
