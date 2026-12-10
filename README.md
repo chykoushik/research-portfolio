@@ -1,7 +1,7 @@
 # Publications and Preprints
 https://chykoushik.github.io/research-portfolio/publications.html
 ---
-## Master Thesis
+## Master Thesis (2023) Universität des Saarlandes
 **Towards a Deep Learning Approach to Regularize Discourse of Collaborative Learner**  
 OSF Preprints. DOI: [10.31237/osf.io/hjk4b](https://doi.org/10.31237/osf.io/hjk4b)  
 Chowdhury, K. (2023). *Towards a Deep Learning Approach to Regularize Discourse of Collaborative Learner*. Center for Open Science.
