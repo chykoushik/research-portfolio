@@ -20,19 +20,15 @@ Chowdhury, K. (2023). *Towards a Deep Learning Approach to Regularize Discourse 
 
 ## IEEE Conferences
 
-1. **A CNN-BiLSTM-GAT Model for Predicting RNA 3D Structures in the Stanford RNA Folding Challenge 2025**  
-   16th IEEE ICCCNT 2025 (Accepted; soon to appear in IEEE Xplore).  
-   Chowdhury, K. (2025). [https://osf.io/v3km8](https://osf.io/v3km8)
-
-2. **Adversarial Machine Learning: Attacking and Safeguarding Image Datasets**  
+1. **Adversarial Machine Learning: Attacking and Safeguarding Image Datasets**  
    Chowdhury, K. (2024). In *Proceedings of the 4th International Conference on Ubiquitous Computing and Intelligent Information Systems (ICUIS)*, Gobichettipalayam, India, pp. 1360–1365.  
    DOI: [10.1109/ICUIS64676.2024.10866337](https://doi.org/10.1109/ICUIS64676.2024.10866337)
 
-3. **Adversarial Vulnerabilities and Defenses in Social Emotion Recognition**  
+2. **Adversarial Vulnerabilities and Defenses in Social Emotion Recognition**  
    Chowdhury, K., & Haydari, A. M. (2024). In *Proceedings of the 19th International Workshop on Semantic and Social Media Adaptation & Personalization (SMAP)*, Athens, Greece, pp. 92–97.  
    DOI: [10.1109/SMAP63474.2024.00026](https://doi.org/10.1109/SMAP63474.2024.00026)
 
-4. **Predicting Autism Spectrum Disorder Using Machine Learning Classifiers**  
+3. **Predicting Autism Spectrum Disorder Using Machine Learning Classifiers**  
    Chowdhury, K., & Iraj, M. A. (2020). In *Proceedings of the International Conference on Recent Trends on Electronics, Information, Communication & Technology (RTEICT)*, Bangalore, India, pp. 324–327.  
    DOI: [10.1109/RTEICT49044.2020.9315717](https://doi.org/10.1109/RTEICT49044.2020.9315717)
 
